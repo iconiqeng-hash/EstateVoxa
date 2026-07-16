@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# EstateVoxa Landing
 
-## Getting Started
+Marketing landing page for [EstateVoxa CRM](../RealEstateCrm) — a separate site from the CRM application.
 
-First, run the development server:
+## What this is
+
+A standalone Next.js site where visitors can:
+
+- Learn about EstateVoxa CRM features
+- See how the product works
+- View pricing plans
+- Click through to sign up or log in on the CRM app
+
+## Setup
 
 ```bash
+cd estateflow-landing
+npm install
+cp .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3001](http://localhost:3001) (or the port shown in your terminal).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Variable | Description |
+|----------|-------------|
+| `NEXT_PUBLIC_CRM_URL` | Base URL of the CRM app (login/signup links). Default: `http://localhost:3000` |
 
-## Learn More
+Example for production:
 
-To learn more about Next.js, take a look at the following resources:
+```env
+NEXT_PUBLIC_CRM_URL=https://app.estatevoxa.com
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Running alongside the CRM
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Start the CRM: `cd ../RealEstateCrm && npm run dev` (port 3000)
+2. Start this site: `npm run dev -- -p 3001`
 
-## Deploy on Vercel
+## Deploy
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Deploy this repo independently to Vercel, Netlify, or any static/Node host. Set `NEXT_PUBLIC_CRM_URL` to your production CRM URL.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+MIT
+# EstateVoxa
