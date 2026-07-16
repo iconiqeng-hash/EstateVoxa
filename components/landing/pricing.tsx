@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 const plans = [
   {
     name: "Starter",
-    price: "₹2,499",
+    price: "₹5,999",
     period: "/month",
     description: "For small teams getting started with digital lead management.",
     features: [
@@ -22,7 +22,7 @@ const plans = [
   },
   {
     name: "Professional",
-    price: "₹5,999",
+    price: "₹9,999",
     period: "/month",
     description: "For growing agencies that need automation and call bridging.",
     features: [
@@ -39,7 +39,7 @@ const plans = [
   },
   {
     name: "Enterprise",
-    price: "₹12,999",
+    price: "₹15,999",
     period: "/month",
     description: "For large brokerages with multiple offices and custom workflows.",
     features: [

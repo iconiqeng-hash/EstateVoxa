@@ -1,7 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { Building2, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
+import { BrandLogo } from "@/components/brand-logo";
 import { Button } from "@/components/ui/button";
 import { crmPath } from "@/lib/config";
 import { cn } from "@/lib/utils";
@@ -18,11 +19,8 @@ export function Navbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-white/20 bg-white/80 backdrop-blur-xl">
       <div className="flex h-16 w-full items-center justify-between px-6 sm:px-8 lg:px-12 xl:px-16">
-        <a href="#" className="flex items-center gap-2.5 font-semibold text-brand-dark">
-          <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-brand text-white shadow-md shadow-brand/30">
-            <Building2 className="h-5 w-5" />
-          </span>
-          <span className="text-lg tracking-tight text-slate-900">EstateVoxa</span>
+        <a href="#" className="flex items-center">
+          <BrandLogo priority className="h-9 sm:h-10" />
         </a>
 
         <nav className="hidden items-center gap-8 md:flex">

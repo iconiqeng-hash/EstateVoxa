@@ -1,4 +1,4 @@
-import { Building2 } from "lucide-react";
+import { BrandLogo } from "@/components/brand-logo";
 import { siteConfig } from "@/lib/config";
 
 const footerLinks = [
@@ -13,12 +13,7 @@ export function Footer() {
       <div className="w-full px-6 sm:px-8 lg:px-12 xl:px-16">
         <div className="flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between">
           <div>
-            <div className="flex items-center gap-2.5 font-semibold text-slate-900">
-              <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand text-white">
-                <Building2 className="h-4 w-4" />
-              </span>
-              EstateVoxa
-            </div>
+            <BrandLogo className="h-9" />
             <p className="mt-3 max-w-xs text-sm text-slate-600">
               {siteConfig.tagline}
             </p>

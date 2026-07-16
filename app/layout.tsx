@@ -11,6 +11,10 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: `${siteConfig.name} — Real Estate CRM for Sales Teams`,
   description: siteConfig.description,
+  icons: {
+    icon: "/estatevoxa-logo.png",
+    apple: "/estatevoxa-logo.png",
+  },
   openGraph: {
     title: siteConfig.name,
     description: siteConfig.description,
